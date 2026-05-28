@@ -3,8 +3,9 @@
 A modern C++ implementation of the classic Xonix game with advanced data structures and multiplayer features, built as a Data Structures course project.
 
 ## 👥 Authors
-- **Usman Ibrahim** - Roll No: 24i-2038
 - **Alishba Inam** - Roll No: 24i-2036
+- **Usman Ibrahim** - Roll No: 24i-2038
+
 
 ## 📋 Table of Contents
 - [About](#about)
@@ -433,9 +434,9 @@ This is an academic project, but suggestions and feedback are welcome! Feel free
 This project is created for educational purposes as part of a Data Structures course.
 
 ## 📧 Contact
-
-- **Usman Ibrahim** - 24i-2038
 - **Alishba Inam** - 24i-2036
+- **Usman Ibrahim** - 24i-2038
+
 - **Institution**: FAST National University
 
 ---
